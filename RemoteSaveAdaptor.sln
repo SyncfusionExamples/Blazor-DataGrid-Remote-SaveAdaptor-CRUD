@@ -5,7 +5,7 @@ VisualStudioVersion = 17.8.34330.188
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoteSaveAdaptor.Server", "Server\RemoteSaveAdaptor.Server.csproj", "{698BDDBD-BE42-422E-AB04-8EE3AEFA8761}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoteSaveAdaptor.Client", "Client\RemoteSaveAdaptor.Client.csproj", "{03A75DC6-FF6F-4DE0-B632-1C52302553ED}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoteSaveAdaptor.Client", "RemoteSaveAdaptor.Client.csproj", "{03A75DC6-FF6F-4DE0-B632-1C52302553ED}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoteSaveAdaptor.Shared", "Shared\RemoteSaveAdaptor.Shared.csproj", "{DB9195D2-6BB7-42DA-BA41-BAAC5C3D926F}"
 EndProject

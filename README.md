@@ -12,7 +12,7 @@ Datasource must be set to json property and set **RemoteSaveAdaptor** to the ada
 
 This is a Blazor hosted application with a clear separation of concerns:
 
-- **Client** (`/Client`): Blazor WebAssembly frontend with the DataGrid UI and client-side data operations
+- **Client** (repository root: `App.razor`, `Layout/`, `Pages/`, `wwwroot/`): Blazor WebAssembly frontend with the DataGrid UI and client-side data operations
 - **Server** (`/Server`): ASP.NET Core backend with API endpoints for CRUD operations  
 - **Shared** (`/Shared`): Shared data models and types used by both client and server
 
