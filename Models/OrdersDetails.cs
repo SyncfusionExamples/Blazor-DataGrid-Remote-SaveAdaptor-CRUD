@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace RemoteSaveAdaptor.Shared
+namespace RemoteSaveAdaptor.Models
 {
 
     public class OrdersDetails

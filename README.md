@@ -10,11 +10,7 @@ Datasource must be set to json property and set **RemoteSaveAdaptor** to the ada
 
 ### Architecture Overview
 
-This is a Blazor hosted application with a clear separation of concerns:
-
-- **Client** (repository root: `App.razor`, `Layout/`, `Pages/`, `wwwroot/`): Blazor WebAssembly frontend with the DataGrid UI and client-side data operations
-- **Server** (`/Server`): ASP.NET Core backend with API endpoints for CRUD operations  
-- **Shared** (`/Shared`): Shared data models and types used by both client and server
+A standalone Blazor WebAssembly app (.NET 10). The DataGrid is bound to in-memory `OrdersDetails` records (`Models/OrdersDetails.cs`) and supports add, edit and delete on the client.
 
 ## Features
 
