@@ -48,5 +48,5 @@ cd Blazor-DataGrid-Remote-SaveAdaptor-CRUD
 ## References
 
 - [Remote Data Binding Guide](https://blazor.syncfusion.com/documentation/datagrid/data-binding/remote-data)
-- [Live Example](https://blazor.syncfusion.com/demos/datagrid/remote-data?theme=bootstrap5)
+- [Live Example](https://blazor.syncfusion.com/demos/datagrid/remote-data?theme=fluent2)
 - [Blazor Hosting Models](https://learn.microsoft.com/aspnet/core/blazor/hosting-models)
